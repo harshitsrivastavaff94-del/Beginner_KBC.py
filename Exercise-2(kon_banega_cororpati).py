@@ -93,4 +93,4 @@ for i in range(len(questions)):
         break 
     print("CONGRATULATIONS!,Player you won",prize_money[i])
 
-print("Game Over !, Thanks for playing try next time")
+print("Game Over !, Thanks for playing try better next time")
